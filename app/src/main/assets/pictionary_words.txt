@@ -1,75 +1,152 @@
-Albero di Natale
-Babbo Natale
-Renna
-Slitta
-Fiocco di neve
-Calza della Befana
-Torrone
-Pandoro
-Panettone
-Stella cometa
-Elfo
-Angelo
-Regalo
-Caminetto
-Cioccola calda
-Pallina di Natale
-Ghirlanda
-Luci natalizie
-Candela
-Presepe
-Befana
-Rudolph
-Fiocco
-Nastro
-Zucchero a velo
-Cannella
-Chiodi di garofano
-Cenone
-Panforte
-Struffoli
-Mandorlato
-Neve
-Biglietto di auguri
-Cartolina natalizia
-Campanella
-Coro natalizio
-Regalo sotto l'albero
+Gatto|1
+Cane|1
+Casa|1
+Auto|1
+Pianta|1
+Sole|1
+Luna|1
+Pesce|1
+Uccello|1
+Mela|1
+Pane|1
+Libro|1
+Palla|1
+Orologio|1
+Chiave|1
+Ombrello|1
+Scarpa|1
+Cappello|1
+Bicchiere|1
+Bottiglia|1
+Telefono|1
+Computer|1
+Chitarra|1
+Pianoforte|1
+Bicicletta|1
+Aereo|1
+Treno|1
+Nave|1
+Montagna|1
+Fiume|1
+Spiaggia|1
+Fiore|1
+Torta|1
+Pizza|1
+Gelato|1
+Occhiali|1
+Sedia|1
+Finestra|1
+Porta|1
+Tavolo|1
+Lampada|1
+Forchetta|1
+Coltello|1
+Cucchiaio|1
+Sacchetto|1
+Parco|1
+Scuola|1
+Ospedale|1
+Farmacia|1
+Supermarket|1
 
-Gatto
-Cane
-Casa
-Auto
-Pianta
-Sole
-Luna
-Pesce
-Uccello
-Mela
-Pane
-Libro
-Palla
-Orologio
-Chiave
-Ombrello
-Scarpa
-Cappello
-Bicchiere
-Bottiglia
-Telefono
-Computer
-Chitarra
-Pianoforte
-Bicicletta
-Aereo
-Treno
-Nave
-Montagna
-Fiume
-Spiaggia
-Fiore
-Torta
-Pizza
-Gelato
-Occhiali
-Sedia
+Albero di Natale|2
+Babbo Natale|2
+Renna|2
+Slitta|2
+Fiocco di neve|2
+Calza della Befana|2
+Torrone|2
+Pandoro|2
+Panettone|2
+Stella cometa|2
+Elfo|2
+Angelo|2
+Regalo|2
+Caminetto|2
+Cioccola calda|2
+Pallina di Natale|2
+Ghirlanda|2
+Luci natalizie|2
+Candela|2
+Presepe|2
+Befana|2
+Rudolph|2
+Fiocco|2
+Nastro|2
+Zucchero a velo|2
+Cannella|2
+Chiodi di garofano|2
+Cenone|2
+Panforte|2
+Struffoli|2
+Mandorlato|2
+Neve|2
+Biglietto di auguri|2
+Cartolina natalizia|2
+Campanella|2
+Coro natalizio|2
+Regalo sotto l'albero|2
+Montagna russa|2
+Giostra|2
+Circo|2
+Parco divertimenti|2
+Aquilone|2
+Barca a vela|2
+Faro|2
+Ponte|2
+Castello|2
+Cavallo|2
+Leone|2
+Elefante|2
+Giraffa|2
+
+L'alba|3
+Il tramonto|3
+La tempesta|3
+L'uragano|3
+Il terremoto|3
+L'eruzione vulcanica|3
+La valanga|3
+Il tornado|3
+L'aurora boreale|3
+L'eclissi|3
+La costellazione|3
+Il buco nero|3
+La galassia|3
+La stazione spaziale|3
+L'astronauta|3
+L'alien|3
+La navicella spaziale|3
+La macchina del tempo|3
+Il laboratorio scientifico|3
+Il microscopio|3
+Il DNA|3
+La cellula|3
+Il cervello|3
+La circolazione sanguigna|3
+La sala operatoria|3
+Il chirurgo|3
+La radiografia|3
+Il vaccino|3
+La foresta pluviale|3
+La savana|3
+Il deserto|3
+L'oasi|3
+La barriera corallina|3
+La balena|3
+Il polpo|3
+Il camaleonte|3
+La formica|3
+L'alveare|3
+La ragnatela|3
+La metamorfosi|3
+La libertà|3
+La giustizia|3
+La memoria|3
+Il tempo|3
+L'amore|3
+La paura|3
+La speranza|3
+Il destino|3
+L'immaginazione|3
+L'ecosistema|3

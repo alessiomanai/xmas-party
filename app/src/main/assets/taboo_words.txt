@@ -73,3 +73,80 @@ PIZZA|formaggio|forno|Italia|fetta|pomodoro
 GELATO|freddo|dolce|cono|gusto|crema
 OCCHIALI|vedere|vista|naso|lenti|montatura
 SEDIA|sedersi|legno|tavolo|seduto|schiena
+
+ALBA|sorgere|Oriente|luce|notte|aurora
+TRAMONTO|sole|caldo|sera|Occidente|notte
+TEMPESTA|vento|pioggia|tuono|fulmine|nube
+URAGANO|vento|tempesta|forza|distruzione|vortice
+TERREMOTO|tremare|scossa|distruzione|suolo|tremito
+ERUZIONE VULCANICA|lava|fuoco|ceneri|magma|montagna
+VALANGA|neve|montagna|scivolare|sepolto|bianco
+TORNADO|vento|tempesta|vortice|distruzione|nube
+AURORA BOREALE|luce|cielo|polo|nord|colori
+ECLISSE|sole|luna|oscurità|cielo|oscuramento
+COSTELLAZIONE|stelle|cielo|figure|mitologia|orientamento
+BUCO NERO|spazio|gravità|assorbire|luce|spaziale
+GALASSIA|spazio|stelle|universo|Via Lattea|cosmos
+STAZIONE SPAZIALE|spazio|astronauti|orbita|moduli|cargo
+ASTRONAUTA|spazio|navicella|cosmonauta|orbita|tuta
+ALIEN|spazio|extraterrestre|verde|navicella|ufo
+NAVE SPAZIALE|spazio|astronauti|orbita|cargo|astronauta
+MACCHINA DEL TEMPO|viaggiare|passato|futuro|orologio|paradosso
+LABORATORIO SCIENTIFICO|ricercatori|esperimenti|provette|scoperte|sperimentare
+MICROSCOPIO|ingrandire|piccolo|oculare|cellule|lente
+DNA|geni|codice|ereditario|cellula|genoma
+CELLULA|DNA|organismo|membrana|microscopio|organelli
+CERVELLO|mente|pensieri|neuroni|testa|pensiero
+CIRCOLAZIONE SANGUIGNA|cuore|vasi|corpo|arterie|polmone
+SALA OPERATORIA|chirurgo|bisturi|ospedale|scalpello|anestesia
+CHIRURGO|medico|bisturi|ospedale|scalpello|anestesia
+RADIOGRAFIA|raggi|immagine|osso|diagnosi|macchina
+VACCINO|medicina|prevenzione|aghi|immunità|siringa
+FORESTA PLUVIALE|pioggia|alberi|umido|tropicale|biodiversità
+SAVANNA|erba|animali|africa|clima|fauna
+DESERTO|sabbia|arido|caldo|niente|siccità
+OASI|deserto|acqua|verde|rifugio|rigoglio
+BARRIERA CORALLINA|mare|subacqueo|ecosistema|pesci|tropicale
+BALENA|mare|enorme|cetaceo|migrare|oceano
+POLPO|mare|tentacoli|mollusco|acqua|cefalopode
+CAMALEONTE|cambiare|colore|lingua|reptile|foresta
+FORMICA|insetto|api|colonia|labirinto|alimento
+ALVEARE|api|miele|regina|esagoni|nido
+RAGNATELA|ragno|filamenti|prede|web|appiccicosa
+METAMORFOSI|trasformazione|cambiare|bruco|farfalla|trasformare
+LIBERTÀ|scelta|oppressione|indipendenza|liberi|liberazione
+GIUSTIZIA|legge|tribunale|imparzialità|diritto|giudizio
+MEMORIA|ricordi|mente|dimenticare|archivio|passato
+TEMPO|orologio|minuti|secondi|passato|cronometro
+AMORE|cuore|sentimento|baciare|partner|passione
+PAURA|timore|spaventare|pericolo|fuga|spavento
+SPERANZA|aspettare|ottimismo|futuro|desiderio|fiduccia
+DESTINO|fortuna|predeterminato|fato|scelta|predestinazione
+IMMAGINAZIONE|fantasia|creare|visione|inventare|creatività
+ECOSISTEMA|naturale|ambiente|specie|equilibrio|biodiversità
+CAVALLO|equino|selva|galoppo|sella|ippico
+LEONE|felino|foresta|criniera|regina|savanna
+ELEFANTE|proboscide|enorme|giganti|savanna|orecchie
+GIRAFFA|collo|lungo|macchie|savanna|lunghezza
+ZEBRA|a strisce|cavallo|savanna|bianco|nero
+COCCODRILLO|reptile|fiume|denti|acqua|alligatore
+TARTARUGA|guscio|lento|acqua|uova|testuggine
+SERPENTE|reptile|scivolare|lingua|veleno|ofide
+RAGNO|ragnatela|otto|zampe|insetto|aracnide
+APE|insetto|miele|pungere|alveare|dardo
+FARFALLA|insetto|ali|metamorfosi|colori|lepidottero
+BRUCO|insetto|metamorfosi|farfalla|mangiare|larva
+DELFINO|mare|intelligente|ecolocalizzazione|acqua|cetaceo
+SQUALO|mare|denti|predatore|pinna|oceano
+PINGUINO|polo|neve|volare|acqua|antartide
+STRUZZO|uccello|correre|lungo|Africa|africano
+CANGURO|australiano|marsupiale|saltare|borsa|marsupio
+KOALA|australiano|marsupiale|eucalipto|albero|foresta
+SCIMMIA|primate|albero|banane|simiesco|simio
+ORSO|foresta|miele|artico|zampe|carnivoro
+LUPO|foresta|branco|ululare|denti|cane
+VOLPE|foresta|astuzia|coda|artico|volare
+CONIGLIO|orecchie|carote|saltare|tana|lepre
+TOPOLINO|formaggio|tana|gatto|Disney|mickey
+CIAMBELLA|dolce|forno|buco|glassa|zuccherata
+CROISSANT|pasta|burro|forno|mezzaluna|sfogliato

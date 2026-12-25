@@ -5,10 +5,15 @@ import org.junit.Test
 
 class WordDeckTest {
     @Test
-    fun pictionaryTrimsWordsAndIgnoresEmptyLines() {
-        val result = WordDeck.pictionary(listOf(" Albero di Natale ", "", "   "))
+    fun pictionaryParsesWordAndDifficulty() {
+        val result = WordDeck.pictionary(listOf(" Albero di Natale | 2 ", "", "   "))
 
-        assertEquals(listOf(WordEntry("Albero di Natale")), result)
+        assertEquals(listOf(WordEntry("Albero di Natale", difficulty = 2)), result)
+    }
+
+    @Test(expected = IllegalArgumentException::class)
+    fun pictionaryRejectsInvalidDifficulty() {
+        WordDeck.pictionary(listOf("Gatto|4"))
     }
 
     @Test
@@ -31,5 +36,12 @@ class WordDeckTest {
     @Test(expected = IllegalArgumentException::class)
     fun tabooRejectsInvalidRows() {
         WordDeck.taboo(listOf("RENNA|Babbo Natale"))
+    }
+
+    @Test
+    fun chiSonoIgnoresEmptyLines() {
+        val result = WordDeck.chiSono(listOf(" Harry Potter ", "", "Yoda"))
+
+        assertEquals(listOf(WordEntry("Harry Potter"), WordEntry("Yoda")), result)
     }
 }

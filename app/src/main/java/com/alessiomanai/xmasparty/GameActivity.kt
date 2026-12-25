@@ -24,6 +24,8 @@ class GameActivity : Activity() {
     private var timerRunning = false
     private var timeUp = false
     private var tabooMode = false
+    private var chiSonoMode = false
+    private var requestedDifficulty = 0
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -37,6 +39,8 @@ class GameActivity : Activity() {
         status = findViewById(R.id.status)
 
         tabooMode = intent.getStringExtra(EXTRA_GAME_TYPE) == GAME_TABOO
+        chiSonoMode = intent.getStringExtra(EXTRA_GAME_TYPE) == GAME_CHI_SONO
+        requestedDifficulty = intent.getIntExtra(EXTRA_DIFFICULTY, 0).coerceIn(0, 3)
         words = loadWords()
         require(words.isNotEmpty()) { "Il mazzo delle parole è vuoto" }
 
@@ -51,8 +55,24 @@ class GameActivity : Activity() {
             words.indices.shuffled()
         }
 
-        gameTitle.setText(if (tabooMode) R.string.taboo else R.string.pictionary)
-        instruction.setText(if (tabooMode) R.string.taboo_instruction else R.string.pictionary_instruction)
+        if (!tabooMode && !chiSonoMode && requestedDifficulty in 1..3) {
+            gameTitle.text = getString(R.string.pictionary_with_difficulty, requestedDifficulty)
+        } else {
+            gameTitle.setText(
+                when {
+                    tabooMode -> R.string.taboo
+                    chiSonoMode -> R.string.chi_sono
+                    else -> R.string.pictionary
+                }
+            )
+        }
+        instruction.setText(
+            when {
+                tabooMode -> R.string.taboo_instruction
+                chiSonoMode -> R.string.chi_sono_instruction
+                else -> R.string.pictionary_instruction
+            }
+        )
         findViewById<Button>(R.id.nextWordButton).setOnClickListener {
             showNextWord()
         }
@@ -76,9 +96,19 @@ class GameActivity : Activity() {
     }
 
     private fun loadWords(): List<WordEntry> {
-        val fileName = if (tabooMode) "taboo_words.txt" else "pictionary_words.txt"
+        val fileName = when {
+            tabooMode -> "taboo_words.txt"
+            chiSonoMode -> "chi_sono_words.txt"
+            else -> "pictionary_words.txt"
+        }
         val lines = assets.open(fileName).bufferedReader().use { it.readLines() }
-        return if (tabooMode) WordDeck.taboo(lines) else WordDeck.pictionary(lines)
+        return when {
+            tabooMode -> WordDeck.taboo(lines)
+            chiSonoMode -> WordDeck.chiSono(lines)
+            requestedDifficulty in 1..3 -> WordDeck.pictionary(lines)
+                .filter { it.difficulty == requestedDifficulty }
+            else -> WordDeck.pictionary(lines)
+        }
     }
 
     private fun showNextWord() {
@@ -177,8 +207,10 @@ class GameActivity : Activity() {
 
     companion object {
         const val EXTRA_GAME_TYPE = "extra_game_type"
+        const val EXTRA_DIFFICULTY = "extra_difficulty"
         const val GAME_PICTIONARY = "pictionary"
         const val GAME_TABOO = "taboo"
+        const val GAME_CHI_SONO = "chi_sono"
 
         private const val TURN_DURATION_MILLIS = 60_000L
         private const val TIMER_TICK_MILLIS = 1_000L

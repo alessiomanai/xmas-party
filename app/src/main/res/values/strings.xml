@@ -5,10 +5,15 @@
     <string name="main_subtitle">Scegli un gioco per iniziare. Ogni turno dura 60 secondi.</string>
     <string name="pictionary">Pictionary</string>
     <string name="pictionary_description">Disegna la parola senza parlarne</string>
+    <string name="pictionary_difficulty">Difficoltà Pictionary</string>
+    <string name="pictionary_with_difficulty">Pictionary - Difficoltà %1$d</string>
     <string name="taboo">Taboo</string>
     <string name="taboo_description">Fai indovinare la parola senza dire le parole vietate</string>
+    <string name="chi_sono">Chi sono?</string>
+    <string name="chi_sono_description">Fai indovinare un personaggio con indizi a risposta sì/no</string>
     <string name="pictionary_instruction">Disegna la parola senza parlare</string>
     <string name="taboo_instruction">Fai indovinare la parola senza pronunciare le parole vietate</string>
+    <string name="chi_sono_instruction">Passa il telefono a un giocatore: legga il personaggio e risponda a domande sì/no</string>
     <string name="time_format">Tempo: %1$d s</string>
     <string name="next_word">Prossima parola</string>
     <string name="time_up">Tempo scaduto!</string>
