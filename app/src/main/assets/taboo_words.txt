@@ -1,0 +1,152 @@
+RENNA|Babbo Natale|slitta|volare|corna|nord
+ALBERO|Natale|decorare|pino|legno|frutti
+BABBO NATALE|regali|barba|renne|slitta|notte
+SLITTA|neve|renne|treno|Babbo Natale|volare
+Fiocco di neve|freddo|bianco|inverno|cristalli|cadere
+CALZA DELLA BEFANA|regalo|piede|Epifania|camino|dolci
+TORRONE|dolce|caramella|nougat|miele|mandorle
+PANDORO|dolce|Natale|zucchero|soffice|Verona
+PANETTONE|dolce|frutta|Natale|lievitato|Milano
+STELLA COMETA|cielo|Natale|albero|luce|viaggio
+ELFO|gnomo|magia|giocattolo|verdi|orecchie
+ANGELO|cielo|ali|Presepe|volare|bianco
+REGALO|scatola|Natale|pacchetto|nastro|sorpresa
+CAMINETTO|fuoco|legna|caldo|fumo|legno
+CIOCCOLA CALDA|bevanda|cacao|freddo|tazza|dolce
+PALLINA DI NATALE|albero|decorazione|vetro|riflesso|rotondo
+GHIRLANDA|corona|porta|decorazione|sempreverde|luci
+LUCI NATALIZIE|albero|notte|decorazione|illuminare|colori
+CANDELA|fuoco|luce|Natale|cera|stoppino
+PRESEPE|Gesù|Maria|Giuseppe|bambino|stalla
+BEFANA|calza|regalo|Epifania|scopa|dolci
+RUDOLPH|renna|naso|volare|corna|rosso
+FIOCCO|neve|pacchetto|regalo|nastro|decorare
+NASTRO|fiocco|pacchetto|regalo|adesivo|avvolgere
+ZUCCHERO A VELO|dolce|torta|bianco|spolverare|dolci
+CANNELLA|spezia|dolce|profumo|scorza|aromatico
+CHIODI DI GAROFANO|spezia|dolce|fiore|aroma|piccolo
+CENONE|cena|Natale|famiglia|pranzare|festoso
+PANFORTE|dolce|frutta secca|Natale|spezie|miele
+STRUFFOLI|dolce|miele|frittelle|piccoli|rotondi
+MANDORLATO|dolce|burro|Natale|croccante|tostato
+NEVE|freddo|bianco|inverno|fiocco|cristalli
+BIGLIETTO DI AUGURI|parola|Natale|carta|scrivere|francobollo
+CARTOLINA NATALIZIA|auguri|francobollo|Natale|immagine|scrivere
+CAMPANELLA|suono|Natale|bicchiere|suonare|tintinnio
+CORO NATALIZIO|musica|voci|Natale|cantare|armonia
+REGALO SOTTO L'ALBERO|pacchetto|Natale|scatola|nascondere|sorpresa
+
+GATTO|cane|pelo|miagolare|micio|fusa
+CANE|gatto|abbaio|osso|cucciolo|leccare
+CASA|abitazione|famiglia|porta|tetto|mura
+AUTO|macchina|guidare|ruote|motore|strada
+PIANTA|fiore|radici|giardino|foglie|acqua
+SOLE|caldo|luce|giorno|astro|tramonto
+LUNA|cielo|notte|satellite|pieno|crescente
+PESCE|acqua|pinne|nuotare|branchie|squalo
+UCCELLO|volare|ali|nido|piume|becco
+MELA|frutta|rosso|seme|croccante|dolce
+PANE|farina|forno|burro|lievito|crosta
+LIBRO|leggere|pagine|storia|copertina|parole
+PALLA|gioco|rimbalzare|sport|gonfiare|calcio
+OROLOGIO|tempo|ore|sveglia|quadrante|lancette
+CHIAVE|serratura|aprire|porta|chiudere|metallica
+OMBRELLO|pioggia|aprire|sole|manico|telo
+SCARPA|piede|calzare|suola|laccetto|tacco
+CAPPELLO|testa|indossare|sole|falda|piume
+BICCHIERE|bere|acqua|vetro|mano|liquido
+BOTTIGLIA|bere|vetro|liquido|tappo|collo
+TELEFONO|chiamare|voce|cellulare|squillo|numeri
+COMPUTER|calcolatore|schermo|tastiera|mouse|byte
+CHITARRA|musica|suonare|corda|plettro|accordare
+PIANOFORTE|musica|suonare|tasti|pedali|note
+BICICLETTA|pedali|ruote|andare|catena|manubrio
+AEREO|volare|ali|aeroporto|motore|nuvole
+TRENO|viaggio|binari|locomotiva|vagoni|stazione
+NAVE|mare|barca|vela|scafo|onda
+MONTAGNA|altitudine|picco|neve|roccia|scalata
+FIUME|acqua|pesce|correre|sorgente|foce
+SPIAGGIA|mare|sabbia|sole|onde|ombrellone
+FIORE|pianta|petali|giardino|profumo|corolla
+TORTA|dolce|forno|compleanno|crema|fette
+PIZZA|formaggio|forno|Italia|fetta|pomodoro
+GELATO|freddo|dolce|cono|gusto|crema
+OCCHIALI|vedere|vista|naso|lenti|montatura
+SEDIA|sedersi|legno|tavolo|seduto|schiena
+
+ALBA|sorgere|Oriente|luce|notte|aurora
+TRAMONTO|sole|caldo|sera|Occidente|notte
+TEMPESTA|vento|pioggia|tuono|fulmine|nube
+URAGANO|vento|tempesta|forza|distruzione|vortice
+TERREMOTO|tremare|scossa|distruzione|suolo|tremito
+ERUZIONE VULCANICA|lava|fuoco|ceneri|magma|montagna
+VALANGA|neve|montagna|scivolare|sepolto|bianco
+TORNADO|vento|tempesta|vortice|distruzione|nube
+AURORA BOREALE|luce|cielo|polo|nord|colori
+ECLISSE|sole|luna|oscurità|cielo|oscuramento
+COSTELLAZIONE|stelle|cielo|figure|mitologia|orientamento
+BUCO NERO|spazio|gravità|assorbire|luce|spaziale
+GALASSIA|spazio|stelle|universo|Via Lattea|cosmos
+STAZIONE SPAZIALE|spazio|astronauti|orbita|moduli|cargo
+ASTRONAUTA|spazio|navicella|cosmonauta|orbita|tuta
+ALIEN|spazio|extraterrestre|verde|navicella|ufo
+NAVE SPAZIALE|spazio|astronauti|orbita|cargo|astronauta
+MACCHINA DEL TEMPO|viaggiare|passato|futuro|orologio|paradosso
+LABORATORIO SCIENTIFICO|ricercatori|esperimenti|provette|scoperte|sperimentare
+MICROSCOPIO|ingrandire|piccolo|oculare|cellule|lente
+DNA|geni|codice|ereditario|cellula|genoma
+CELLULA|DNA|organismo|membrana|microscopio|organelli
+CERVELLO|mente|pensieri|neuroni|testa|pensiero
+CIRCOLAZIONE SANGUIGNA|cuore|vasi|corpo|arterie|polmone
+SALA OPERATORIA|chirurgo|bisturi|ospedale|scalpello|anestesia
+CHIRURGO|medico|bisturi|ospedale|scalpello|anestesia
+RADIOGRAFIA|raggi|immagine|osso|diagnosi|macchina
+VACCINO|medicina|prevenzione|aghi|immunità|siringa
+FORESTA PLUVIALE|pioggia|alberi|umido|tropicale|biodiversità
+SAVANNA|erba|animali|africa|clima|fauna
+DESERTO|sabbia|arido|caldo|niente|siccità
+OASI|deserto|acqua|verde|rifugio|rigoglio
+BARRIERA CORALLINA|mare|subacqueo|ecosistema|pesci|tropicale
+BALENA|mare|enorme|cetaceo|migrare|oceano
+POLPO|mare|tentacoli|mollusco|acqua|cefalopode
+CAMALEONTE|cambiare|colore|lingua|reptile|foresta
+FORMICA|insetto|api|colonia|labirinto|alimento
+ALVEARE|api|miele|regina|esagoni|nido
+RAGNATELA|ragno|filamenti|prede|web|appiccicosa
+METAMORFOSI|trasformazione|cambiare|bruco|farfalla|trasformare
+LIBERTÀ|scelta|oppressione|indipendenza|liberi|liberazione
+GIUSTIZIA|legge|tribunale|imparzialità|diritto|giudizio
+MEMORIA|ricordi|mente|dimenticare|archivio|passato
+TEMPO|orologio|minuti|secondi|passato|cronometro
+AMORE|cuore|sentimento|baciare|partner|passione
+PAURA|timore|spaventare|pericolo|fuga|spavento
+SPERANZA|aspettare|ottimismo|futuro|desiderio|fiduccia
+DESTINO|fortuna|predeterminato|fato|scelta|predestinazione
+IMMAGINAZIONE|fantasia|creare|visione|inventare|creatività
+ECOSISTEMA|naturale|ambiente|specie|equilibrio|biodiversità
+CAVALLO|equino|selva|galoppo|sella|ippico
+LEONE|felino|foresta|criniera|regina|savanna
+ELEFANTE|proboscide|enorme|giganti|savanna|orecchie
+GIRAFFA|collo|lungo|macchie|savanna|lunghezza
+ZEBRA|a strisce|cavallo|savanna|bianco|nero
+COCCODRILLO|reptile|fiume|denti|acqua|alligatore
+TARTARUGA|guscio|lento|acqua|uova|testuggine
+SERPENTE|reptile|scivolare|lingua|veleno|ofide
+RAGNO|ragnatela|otto|zampe|insetto|aracnide
+APE|insetto|miele|pungere|alveare|dardo
+FARFALLA|insetto|ali|metamorfosi|colori|lepidottero
+BRUCO|insetto|metamorfosi|farfalla|mangiare|larva
+DELFINO|mare|intelligente|ecolocalizzazione|acqua|cetaceo
+SQUALO|mare|denti|predatore|pinna|oceano
+PINGUINO|polo|neve|volare|acqua|antartide
+STRUZZO|uccello|correre|lungo|Africa|africano
+CANGURO|australiano|marsupiale|saltare|borsa|marsupio
+KOALA|australiano|marsupiale|eucalipto|albero|foresta
+SCIMMIA|primate|albero|banane|simiesco|simio
+ORSO|foresta|miele|artico|zampe|carnivoro
+LUPO|foresta|branco|ululare|denti|cane
+VOLPE|foresta|astuzia|coda|artico|volare
+CONIGLIO|orecchie|carote|saltare|tana|lepre
+TOPOLINO|formaggio|tana|gatto|Disney|mickey
+CIAMBELLA|dolce|forno|buco|glassa|zuccherata
+CROISSANT|pasta|burro|forno|mezzaluna|sfogliato
