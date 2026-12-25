@@ -35,7 +35,7 @@ class WordDeckTest {
 
     @Test(expected = IllegalArgumentException::class)
     fun tabooRejectsInvalidRows() {
-        WordDeck.taboo(listOf("RENNA|Babbo Natale"))
+        WordDeck.taboo(listOf("RENNA|Babbo Natale|slitta|volare"))
     }
 
     @Test

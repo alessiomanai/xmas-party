@@ -14,7 +14,7 @@ object WordDeck {
             .map { line ->
                 val parts = line.split('|').map { it.trim() }
                 require(parts.size == 2 && parts[0].isNotEmpty() && parts[1] in listOf("1", "2", "3")) {
-                    "Riga Pictionary non valida: $line"
+                    "Riga Pictionary non valida"
                 }
                 WordEntry(parts[0], difficulty = parts[1].toInt())
             }
@@ -27,7 +27,7 @@ object WordDeck {
             .map { line ->
                 val parts = line.split('|').map { it.trim() }
                 require(parts.size == 6 && parts.all { it.isNotEmpty() }) {
-                    "Riga Taboo non valida: $line"
+                    "Riga Taboo non valida"
                 }
                 WordEntry(parts[0], parts.drop(1))
             }

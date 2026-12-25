@@ -7,6 +7,7 @@ import android.os.CountDownTimer
 import android.view.View
 import android.widget.Button
 import android.widget.TextView
+import java.io.IOException
 
 class GameActivity : Activity() {
     private lateinit var gameTitle: TextView
@@ -29,6 +30,34 @@ class GameActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        when (intent.getStringExtra(EXTRA_GAME_TYPE)) {
+            GAME_PICTIONARY -> {
+                requestedDifficulty = intent.getIntExtra(EXTRA_DIFFICULTY, 0)
+                if (requestedDifficulty !in 1..3) {
+                    finish()
+                    return
+                }
+            }
+            GAME_TABOO -> tabooMode = true
+            GAME_CHI_SONO -> chiSonoMode = true
+            else -> {
+                finish()
+                return
+            }
+        }
+
+        words = try {
+            loadWords()
+        } catch (_: IOException) {
+            emptyList()
+        } catch (_: IllegalArgumentException) {
+            emptyList()
+        }
+        if (words.isEmpty()) {
+            finish()
+            return
+        }
+
         setContentView(R.layout.activity_game)
 
         gameTitle = findViewById(R.id.gameTitle)
@@ -37,12 +66,6 @@ class GameActivity : Activity() {
         wordText = findViewById(R.id.word)
         forbiddenWords = findViewById(R.id.forbiddenWords)
         status = findViewById(R.id.status)
-
-        tabooMode = intent.getStringExtra(EXTRA_GAME_TYPE) == GAME_TABOO
-        chiSonoMode = intent.getStringExtra(EXTRA_GAME_TYPE) == GAME_CHI_SONO
-        requestedDifficulty = intent.getIntExtra(EXTRA_DIFFICULTY, 0).coerceIn(0, 3)
-        words = loadWords()
-        require(words.isNotEmpty()) { "Il mazzo delle parole è vuoto" }
 
         val savedOrder = savedInstanceState?.getIntegerArrayList(STATE_ORDER)
         order = if (

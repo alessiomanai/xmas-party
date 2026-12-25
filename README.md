@@ -20,7 +20,7 @@ Servono Android Studio, JDK 17 e Android SDK 34.
 
 1. Apri la cartella del progetto in Android Studio.
 2. Attendi la sincronizzazione di Gradle.
-3. Esegui l'app su un dispositivo o emulatore con Android 8.0 (API 26) o successive.
+3. Esegui l'app su un dispositivo o emulatore con Android 11 (API 30) o successive.
 
 Da terminale:
 
