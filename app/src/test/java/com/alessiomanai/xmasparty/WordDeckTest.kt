@@ -13,10 +13,17 @@ class WordDeckTest {
 
     @Test
     fun tabooParsesWordAndForbiddenWords() {
-        val result = WordDeck.taboo(listOf(" RENNA | Babbo Natale | slitta | volare "))
+        val result = WordDeck.taboo(
+            listOf(" RENNA | Babbo Natale | slitta | volare | corna | nord ")
+        )
 
         assertEquals(
-            listOf(WordEntry("RENNA", listOf("Babbo Natale", "slitta", "volare"))),
+            listOf(
+                WordEntry(
+                    "RENNA",
+                    listOf("Babbo Natale", "slitta", "volare", "corna", "nord")
+                )
+            ),
             result
         )
     }

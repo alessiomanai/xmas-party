@@ -1,75 +1,75 @@
-RENNA|Babbo Natale|slitta|volare
-ALBERO|Natale|decorare|pino
-BABBO NATALE|regali|barba|renne
-SLITTA|neve|renne|treno
-Fiocco di neve|freddo|bianco|inverno
-CALZA DELLA BEFANA|regalo|piede|Epifania
-TORRONE|dolce|caramella|nougat
-PANDORO|dolce|Natale|zucchero
-PANETTONE|dolce|frutta|Natale
-STELLA COMETA|cielo|Natale|albero
-ELFO|gnomo|magia|giocattolo
-ANGELO|cielo|ali|Presepe
-REGALO|scatola|Natale|pacchetto
-CAMINETTO|fuoco|legna|caldo
-CIOCCOLA CALDA|bevanda|cacao|freddo
-PALLINA DI NATALE|albero|decorazione|vetro
-GHIRLANDA|corona|porta|decorazione
-LUCI NATALIZIE|albero|notte|decorazione
-CANDELA|fuoco|luce|Natale
-PRESEPE|Gesù|Maria|Giuseppe
-BEFANA|calza|regalo|Epifania
-RUDOLPH|renna|naso|volare
-FIOCCO|neve|pacchetto|regalo
-NASTRO|fiocco|pacchetto|regalo
-ZUCCHERO A VELO|dolce|torta|bianco
-CANNELLA|spezia|dolce|profumo
-CHIODI DI GAROFANO|spezia|dolce|fiore
-CENONE|cena|Natale|famiglia
-PANFORTE|dolce|frutta secca|Natale
-STRUFFOLI|dolce|miele|frittelle
-MANDORLATO|dolce|burro|Natale
-NEVE|freddo|bianco|inverno
-BIGLIETTO DI AUGURI|parola|Natale|carta
-CARTOLINA NATALIZIA|auguri|francobollo|Natale
-CAMPANELLA|suono|Natale|allocco
-CORO NATALIZIO|musica|voci|Natale
-REGALO SOTTO L'ALBERO|pacchetto|Natale|scatola
+RENNA|Babbo Natale|slitta|volare|corna|nord
+ALBERO|Natale|decorare|pino|legno|frutti
+BABBO NATALE|regali|barba|renne|slitta|notte
+SLITTA|neve|renne|treno|Babbo Natale|volare
+Fiocco di neve|freddo|bianco|inverno|cristalli|cadere
+CALZA DELLA BEFANA|regalo|piede|Epifania|camino|dolci
+TORRONE|dolce|caramella|nougat|miele|mandorle
+PANDORO|dolce|Natale|zucchero|soffice|Verona
+PANETTONE|dolce|frutta|Natale|lievitato|Milano
+STELLA COMETA|cielo|Natale|albero|luce|viaggio
+ELFO|gnomo|magia|giocattolo|verdi|orecchie
+ANGELO|cielo|ali|Presepe|volare|bianco
+REGALO|scatola|Natale|pacchetto|nastro|sorpresa
+CAMINETTO|fuoco|legna|caldo|fumo|legno
+CIOCCOLA CALDA|bevanda|cacao|freddo|tazza|dolce
+PALLINA DI NATALE|albero|decorazione|vetro|riflesso|rotondo
+GHIRLANDA|corona|porta|decorazione|sempreverde|luci
+LUCI NATALIZIE|albero|notte|decorazione|illuminare|colori
+CANDELA|fuoco|luce|Natale|cera|stoppino
+PRESEPE|Gesù|Maria|Giuseppe|bambino|stalla
+BEFANA|calza|regalo|Epifania|scopa|dolci
+RUDOLPH|renna|naso|volare|corna|rosso
+FIOCCO|neve|pacchetto|regalo|nastro|decorare
+NASTRO|fiocco|pacchetto|regalo|adesivo|avvolgere
+ZUCCHERO A VELO|dolce|torta|bianco|spolverare|dolci
+CANNELLA|spezia|dolce|profumo|scorza|aromatico
+CHIODI DI GAROFANO|spezia|dolce|fiore|aroma|piccolo
+CENONE|cena|Natale|famiglia|pranzare|festoso
+PANFORTE|dolce|frutta secca|Natale|spezie|miele
+STRUFFOLI|dolce|miele|frittelle|piccoli|rotondi
+MANDORLATO|dolce|burro|Natale|croccante|tostato
+NEVE|freddo|bianco|inverno|fiocco|cristalli
+BIGLIETTO DI AUGURI|parola|Natale|carta|scrivere|francobollo
+CARTOLINA NATALIZIA|auguri|francobollo|Natale|immagine|scrivere
+CAMPANELLA|suono|Natale|bicchiere|suonare|tintinnio
+CORO NATALIZIO|musica|voci|Natale|cantare|armonia
+REGALO SOTTO L'ALBERO|pacchetto|Natale|scatola|nascondere|sorpresa
 
-GATTO|cane|pelo|miagolare
-CANE|gatto|abbaio|osso
-CASA|abitazione|famiglia|porta
-AUTO|macchina|guidare|ruote
-PIANTA|fiore|radici|giardino
-SOLE|caldo|luce|giorno
-LUNA|cielo|notte|satellite
-PESCE|acqua|pinne|nuotare
-UCCELLO|volare|ali|nido
-MELA|frutta|rosso|seme
-PANE|farina|forno|burro
-LIBRO|leggere|pagine|storia
-PALLA|gioco|rimbalzare|sport
-OROLOGIO|tempo|ore|sveglia
-CHIAVE|serratura|aprire|porta
-OMBRELLO|pioggia|aprire|sole
-SCARPA|piede|calzare|suola
-CAPPELLO|testa|indossare|sole
-BICCHIERE|bere|acqua|vetro
-BOTTIGLIA|bere|vetro|liquido
-TELEFONO|chiamare|voce|cellulare
-COMPUTER|calcolatore|schermo|tastiera
-CHITARRA|musica|suonare|corda
-PIANOFORTE|musica|suonare|tasti
-BICICLETTA|pedali|ruote|andare
-AEREO|volare|ali|aeroporto
-TRENO|viaggio|binari|locomotiva
-NAVE|mare|barca|vela
-MONTAGNA|altitudine|picco|neve
-FIUME|acqua|pesce|correre
-SPIAGGIA|mare|sabbia|sole
-FIORE|pianta|petali|giardino
-TORTA|dolce|forno|compleanno
-PIZZA|formaggio|forno|Italia
-GELATO|freddo|dolce|cono
-OCCHIALI|vedere|vista|naso
-SEDIA|sedersi|legno|tavolo
+GATTO|cane|pelo|miagolare|micio|fusa
+CANE|gatto|abbaio|osso|cucciolo|leccare
+CASA|abitazione|famiglia|porta|tetto|mura
+AUTO|macchina|guidare|ruote|motore|strada
+PIANTA|fiore|radici|giardino|foglie|acqua
+SOLE|caldo|luce|giorno|astro|tramonto
+LUNA|cielo|notte|satellite|pieno|crescente
+PESCE|acqua|pinne|nuotare|branchie|squalo
+UCCELLO|volare|ali|nido|piume|becco
+MELA|frutta|rosso|seme|croccante|dolce
+PANE|farina|forno|burro|lievito|crosta
+LIBRO|leggere|pagine|storia|copertina|parole
+PALLA|gioco|rimbalzare|sport|gonfiare|calcio
+OROLOGIO|tempo|ore|sveglia|quadrante|lancette
+CHIAVE|serratura|aprire|porta|chiudere|metallica
+OMBRELLO|pioggia|aprire|sole|manico|telo
+SCARPA|piede|calzare|suola|laccetto|tacco
+CAPPELLO|testa|indossare|sole|falda|piume
+BICCHIERE|bere|acqua|vetro|mano|liquido
+BOTTIGLIA|bere|vetro|liquido|tappo|collo
+TELEFONO|chiamare|voce|cellulare|squillo|numeri
+COMPUTER|calcolatore|schermo|tastiera|mouse|byte
+CHITARRA|musica|suonare|corda|plettro|accordare
+PIANOFORTE|musica|suonare|tasti|pedali|note
+BICICLETTA|pedali|ruote|andare|catena|manubrio
+AEREO|volare|ali|aeroporto|motore|nuvole
+TRENO|viaggio|binari|locomotiva|vagoni|stazione
+NAVE|mare|barca|vela|scafo|onda
+MONTAGNA|altitudine|picco|neve|roccia|scalata
+FIUME|acqua|pesce|correre|sorgente|foce
+SPIAGGIA|mare|sabbia|sole|onde|ombrellone
+FIORE|pianta|petali|giardino|profumo|corolla
+TORTA|dolce|forno|compleanno|crema|fette
+PIZZA|formaggio|forno|Italia|fetta|pomodoro
+GELATO|freddo|dolce|cono|gusto|crema
+OCCHIALI|vedere|vista|naso|lenti|montatura
+SEDIA|sedersi|legno|tavolo|seduto|schiena

@@ -18,6 +18,7 @@ class GameActivity : Activity() {
 
     private var countDownTimer: CountDownTimer? = null
     private var words: List<WordEntry> = emptyList()
+    private var order: List<Int> = emptyList()
     private var currentIndex = 0
     private var remainingMillis = TURN_DURATION_MILLIS
     private var timerRunning = false
@@ -38,6 +39,17 @@ class GameActivity : Activity() {
         tabooMode = intent.getStringExtra(EXTRA_GAME_TYPE) == GAME_TABOO
         words = loadWords()
         require(words.isNotEmpty()) { "Il mazzo delle parole è vuoto" }
+
+        val savedOrder = savedInstanceState?.getIntegerArrayList(STATE_ORDER)
+        order = if (
+            savedOrder != null &&
+            savedOrder.size == words.size &&
+            savedOrder.toSet() == words.indices.toSet()
+        ) {
+            savedOrder
+        } else {
+            words.indices.shuffled()
+        }
 
         gameTitle.setText(if (tabooMode) R.string.taboo else R.string.pictionary)
         instruction.setText(if (tabooMode) R.string.taboo_instruction else R.string.pictionary_instruction)
@@ -103,7 +115,7 @@ class GameActivity : Activity() {
     }
 
     private fun showCurrentWord() {
-        val entry = words[currentIndex]
+        val entry = words[order[currentIndex]]
         wordText.text = entry.word
 
         if (tabooMode) {
@@ -149,6 +161,7 @@ class GameActivity : Activity() {
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
+        outState.putIntegerArrayList(STATE_ORDER, ArrayList(order))
         outState.putInt(STATE_INDEX, currentIndex)
         outState.putLong(STATE_REMAINING, remainingMillis)
         outState.putBoolean(STATE_RUNNING, timerRunning)
@@ -169,6 +182,7 @@ class GameActivity : Activity() {
 
         private const val TURN_DURATION_MILLIS = 60_000L
         private const val TIMER_TICK_MILLIS = 1_000L
+        private const val STATE_ORDER = "state_order"
         private const val STATE_INDEX = "state_index"
         private const val STATE_REMAINING = "state_remaining"
         private const val STATE_RUNNING = "state_running"
