@@ -9,7 +9,7 @@ App Android nativa per una serata di giochi natalizi con versioni digitali di Pi
 - Nel Taboo sono mostrate anche le tre parole vietate.
 - Al termine del tempo: suono di notifica e messaggio "Tempo scaduto!".
 - Pulsante "Prossima parola" per passare subito alla carta successiva.
-- 37 parole natalizie per ciascun gioco.
+- 74 parole per Pictionary e 74 carte per Taboo: 37 natalizie e 37 classiche ciascuno.
 
 ## Aprire il progetto
 
