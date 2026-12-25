@@ -1,0 +1,37 @@
+RENNA|Babbo Natale|slitta|volare
+ALBERO|Natale|decorare|pino
+BABBO NATALE|regali|barba|renne
+SLITTA|neve|renne|treno
+Fiocco di neve|freddo|bianco|inverno
+CALZA DELLA BEFANA|regalo|piede|Epifania
+TORRONE|dolce|caramella|nougat
+PANDORO|dolce|Natale|zucchero
+PANETTONE|dolce|frutta|Natale
+STELLA COMETA|cielo|Natale|albero
+ELFO|gnomo|magia|giocattolo
+ANGELO|cielo|ali|Presepe
+REGALO|scatola|Natale|pacchetto
+CAMINETTO|fuoco|legna|caldo
+CIOCCOLA CALDA|bevanda|cacao|freddo
+PALLINA DI NATALE|albero|decorazione|vetro
+GHIRLANDA|corona|porta|decorazione
+LUCI NATALIZIE|albero|notte|decorazione
+CANDELA|fuoco|luce|Natale
+PRESEPE|Gesù|Maria|Giuseppe
+BEFANA|calza|regalo|Epifania
+RUDOLPH|renna|naso|volare
+FIOCCO|neve|pacchetto|regalo
+NASTRO|fiocco|pacchetto|regalo
+ZUCCHERO A VELO|dolce|torta|bianco
+CANNELLA|spezia|dolce|profumo
+CHIODI DI GAROFANO|spezia|dolce|fiore
+CENONE|cena|Natale|famiglia
+PANFORTE|dolce|frutta secca|Natale
+STRUFFOLI|dolce|miele|frittelle
+MANDORLATO|dolce|burro|Natale
+NEVE|freddo|bianco|inverno
+BIGLIETTO DI AUGURI|parola|Natale|carta
+CARTOLINA NATALIZIA|auguri|francobollo|Natale
+CAMPANELLA|suono|Natale|allocco
+CORO NATALIZIO|musica|voci|Natale
+REGALO SOTTO L'ALBERO|pacchetto|Natale|scatola
